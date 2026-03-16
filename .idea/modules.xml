@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/inoguard-renewal.iml" filepath="$PROJECT_DIR$/inoguard-renewal.iml" />
+      <module fileurl="file://$PROJECT_DIR$/inogard-renewal.iml" filepath="$PROJECT_DIR$/inogard-renewal.iml" />
     </modules>
   </component>
 </project>
